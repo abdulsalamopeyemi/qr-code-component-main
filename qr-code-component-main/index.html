@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="X-UA-compatible" content="IE=Edge" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | QR code component</title>
+
+    <style>
+      html {
+        font-size: 62.5%;
+      }
+
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: hsl(212, 45%, 89%);
+        font-family:'Outfit', sans-serif;
+
+        font-size: 1.6rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+
+      .content-div {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        justify-content: center;
+        align-items: center;
+        max-width: 30rem;
+        background-color: hsl(0, 0%, 100%);
+        border-radius: 2rem;
+        padding: 2rem;
+        text-align: center;
+        box-shadow: 2px 2px 15px rgb(0, 0, 0, 0.2);
+      }
+
+      .qr-code-img {
+        max-width: 100%;
+        display: block;
+        min-height: auto;
+        border-radius: 1rem;
+        margin-bottom: 1rem;
+      }
+      .content-div h2 {
+        color: hsl(218, 44%, 22%);
+        font-size: 2rem;
+        font-weight: 700;
+        line-height: 1.1;
+        padding-inline: 0.5rem;
+      }
+
+      .content-div p {
+        color: hsl(216, 15%, 48%);
+        font-size: 1.5rem;
+        font-weight: 500;
+        line-height: 1.4;
+        text-align: center;
+      }
+
+      @media screen and (max-width: 19em) {
+        .content-div {
+          max-width: 25rem;
+          box-shadow: 1px 1px 5px rgb(0, 0, 0, 0.2);
+          border-radius: 2rem;
+        }
+
+        .content-div img {
+          border-radius: 1rem;
+        }
+
+        .content-div h2 {
+          font-size: 1.7rem;
+          padding: 0;
+        }
+
+        .content-div p {
+          font-size: 1.2rem;
+          line-height: 1.5;
+          padding: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="main-section">
+      <div class="content-div">
+        <img
+          class="qr-code-img"
+          src="images/image-qr-code.png"
+          alt="The QR code component image"
+        />
+        <h2>Improve your front-end skills by building projects</h2>
+        <p>
+          Scan the QR code to visit Frontend Mentor and take your coding skills
+          to the next level
+        </p>
+      </div>
+    </main>
+
+    <!--   <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Opeyemi Abdulsalam Rufus</a>.
+  </div> -->
+  </body>
+</html>
